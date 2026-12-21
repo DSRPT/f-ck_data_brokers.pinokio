@@ -2,7 +2,7 @@
 
 [![Install with Pinokio](https://badges.pinokio.co/install.svg)](https://pinokio.co/resolve?url=https://github.com/DSRPT/f-ck_data_brokers.pinokio)
 
-One-click [Pinokio](https://pinokio.co) launcher for [`f-ck_data_brokers`](https://github.com/gary23w/f-ck_data_brokers), a free, open-source, dependency-free Python script that sends legal opt-out and deletion requests to data brokers on your behalf.
+One-click [Pinokio](https://pinokio.co) launcher for [`f-ck_data_brokers`](https://databrokers.dev/), a free, open-source, dependency-free Python script that sends legal opt-out and deletion requests to data brokers on your behalf. The [source code](https://github.com/gary23w/f-ck_data_brokers) is available on GitHub.
 
 ## What this does
 
